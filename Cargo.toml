@@ -10,7 +10,7 @@ description = "Self-hosted GitHub repository discovery & multi-branch tracking P
 [dependencies]
 axum = { version = "0.8", features = ["macros"] }
 tokio = { version = "1.40", features = ["full"] }
-rusqlite = { version = "0.43", features = ["bundled"] }
+rusqlite = { version = "0.44", features = ["bundled"] }
 reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
